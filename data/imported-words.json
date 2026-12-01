@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-10-08",
-    "wordCount": 15580,
+    "generatedAt": "2026-12-01",
+    "wordCount": 15601,
     "requestedLimit": null,
-    "candidateCount": 15580,
+    "candidateCount": 15601,
     "selectionPolicy": "all-qualified-candidates",
     "sources": {
       "oewn": "2025",
@@ -767,6 +767,57 @@
         "src-kowiktionary",
         "src-simplewiktionary"
       ]
+    },
+    {
+      "id": "wd-import-bay-n",
+      "lemma": "bay",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-bay-n-sense-1",
+          "ko": [
+            "(사냥개의) 으르렁거리는 소리, 짖는 소리.",
+            "궁지, 쫓겨서 몰린 상태, 막다른 골목; (궁지에 몰려) 덤벼드는 자세.",
+            "(지형) 만(灣)."
+          ],
+          "en": [
+            "A bay is water with land around most of it.",
+            "A bay is also a kind of horse that is reddish brown with black legs, mane, and tail."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "bays",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-bay-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-bay-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-bay-v"
     },
     {
       "id": "wd-import-bed-n",
@@ -4471,75 +4522,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-air-v"
-    },
-    {
-      "id": "wd-import-ally-v",
-      "lemma": "ally",
-      "partOfSpeech": [
-        "verb"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-ally-v-sense-1",
-          "ko": [
-            "여자 이름 (given name).",
-            "같은 종류로 하다.",
-            "제휴시키다."
-          ],
-          "en": [
-            "If you ally yourself with someone, you become their ally.",
-            "If two things are allied, they are related, are connected, or have many similarities."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "allies",
-          "type": "third-person"
-        },
-        {
-          "form": "allied",
-          "type": "past"
-        },
-        {
-          "form": "allied",
-          "type": "past-participle"
-        },
-        {
-          "form": "allying",
-          "type": "present-participle"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-ally-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        },
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-alliance-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈæl.aɪ",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-ally-v"
     },
     {
       "id": "wd-import-arch-n",
@@ -10307,6 +10289,48 @@
       "familyHeadwordId": "wd-import-end-v"
     },
     {
+      "id": "wd-import-eve-n",
+      "lemma": "eve",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-eve-n-sense-1",
+          "ko": [
+            "전야.",
+            "여자 이름 (given name)."
+          ],
+          "en": [
+            "The day or night before, usually used for holidays.",
+            "Evening."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "eves",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "iːv",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-even-adj",
       "lemma": "even",
       "partOfSpeech": [
@@ -13544,6 +13568,49 @@
       ]
     },
     {
+      "id": "wd-import-iris-n",
+      "lemma": "iris",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-iris-n-sense-1",
+          "ko": [
+            "(해부) 눈 속의 홍채.",
+            "(식물) 붓꽃.",
+            "(그리스 신화) 심부름 또는 전갈을 하는 여신 이름: 이리스."
+          ],
+          "en": [
+            "Your iris is the black part in the middle of your eye.",
+            "An iris is a type of flowering plant."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "irises",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈaɪɹɪs",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-iron-n",
       "lemma": "iron",
       "partOfSpeech": [
@@ -13599,6 +13666,48 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-iron-v"
+    },
+    {
+      "id": "wd-import-ivy-n",
+      "lemma": "ivy",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-ivy-n-sense-1",
+          "ko": [
+            "(식물) 담쟁이덩굴.",
+            "여자 이름 (given name)."
+          ],
+          "en": [
+            "Ivy is a type of climbing plant with the scientific name of Hedera helix.",
+            "The Ivy League is a group of eight of the oldest universities in the United States."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "ivies",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈaɪvi",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-jam-n",
@@ -13743,6 +13852,54 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-jar-v"
+    },
+    {
+      "id": "wd-import-john-n",
+      "lemma": "john",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-john-n-sense-1",
+          "ko": [
+            "남자 이름 존.",
+            "매춘부를 찾는 남자를 이르는 속어.",
+            "'화장실'을 이르는 속어."
+          ],
+          "en": [
+            "A john is a toilet.",
+            "A john is a prostitute’s client."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "johns",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈdʒɑn",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈdʒɒn",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-join-v",
@@ -14260,6 +14417,50 @@
         {
           "ipa": "noʊ",
           "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-lady-n",
+      "lemma": "lady",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-lady-n-sense-1",
+          "ko": [
+            "부인, 숙녀.",
+            "여성의 일반적 호칭.",
+            "(영국) 귀족의 아내의 성 앞에 붙이는 경칭. 또는 그와 같은 여성 귀족의 직위."
+          ],
+          "en": [
+            "A polite way of saying \"woman\".",
+            "The wife of a lord or a woman who holds the office in her own right.",
+            "A polite woman who is respected."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "ladies",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈleɪdi",
+          "variety": "",
           "sourceId": "src-oewn"
         }
       ],
@@ -15091,6 +15292,55 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-look-v"
+    },
+    {
+      "id": "wd-import-lord-n",
+      "lemma": "lord",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-lord-n-sense-1",
+          "ko": [
+            "(봉건사회) 군주. 또는 영주.",
+            "(영국) 귀족의 작위 경.",
+            "(종교) 하나님, 주님."
+          ],
+          "en": [
+            "The Lord is a Judeo-Christian title for God.",
+            "A lord is a person who has authority over others; a ruler.",
+            "A Lord is a title given by a king or queen."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "lords",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "lɔːd",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "lɔɹd",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-lord-v",
@@ -23432,6 +23682,57 @@
       "familyHeadwordId": "wd-import-wet-v"
     },
     {
+      "id": "wd-import-will-n",
+      "lemma": "will",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-will-n-sense-1",
+          "ko": [
+            "품은 뜻, 의지.",
+            "유언장.",
+            "남자 이름."
+          ],
+          "en": [
+            "A will is a statement about what you want to happen after you die.",
+            "Will is the ability to push through difficulties."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "wills",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-will-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "wɪl",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-will-v"
+    },
+    {
       "id": "wd-import-will-v",
       "lemma": "will",
       "partOfSpeech": [
@@ -24445,6 +24746,74 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-allow-v"
+    },
+    {
+      "id": "wd-import-ally-v",
+      "lemma": "ally",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-ally-v-sense-1",
+          "ko": [
+            "같은 종류로 하다.",
+            "제휴시키다."
+          ],
+          "en": [
+            "If you ally yourself with someone, you become their ally.",
+            "If two things are allied, they are related, are connected, or have many similarities."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "allies",
+          "type": "third-person"
+        },
+        {
+          "form": "allied",
+          "type": "past"
+        },
+        {
+          "form": "allied",
+          "type": "past-participle"
+        },
+        {
+          "form": "allying",
+          "type": "present-participle"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-ally-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-alliance-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈæl.aɪ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-ally-v"
     },
     {
       "id": "wd-import-angle-v",
@@ -25601,55 +25970,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-bark-v"
-    },
-    {
-      "id": "wd-import-bay-n",
-      "lemma": "bay",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-bay-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "A bay is water with land around most of it.",
-            "A bay is also a kind of horse that is reddish brown with black legs, mane, and tail."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "bays",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-bay-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        },
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-bay-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-bay-v"
     },
     {
       "id": "wd-import-bee-n",
@@ -27203,6 +27523,119 @@
       "familyHeadwordId": "wd-import-breed-v"
     },
     {
+      "id": "wd-import-brood-n",
+      "lemma": "brood",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-brood-n-sense-1",
+          "ko": [
+            "특정 동물의 새끼들, 특히 같은 어미에게서 한꺼번에 부화한 새나 가금류의 무리.",
+            "(불가산 명사) 알을 낳는 생물의 새끼들(특히 한꺼번에 태어난 경우).",
+            "(가산/불가산 명사) 벌, 개미, 일부 말벌과 같은 사회성 곤충의 알과 유충(특히 군집 내의 특별한 육아실이나 벌집 등에 모여 있는 상태)."
+          ],
+          "en": [
+            "A brood is the young of certain animals hatched at one time by the same mother."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "broods",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-brood-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "bɹuːd",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-brood-v"
+    },
+    {
+      "id": "wd-import-brood-v",
+      "lemma": "brood",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-brood-v-sense-1",
+          "ko": [
+            "특정 동물의 새끼들, 특히 같은 어미에게서 한꺼번에 부화한 새나 가금류의 무리.",
+            "(불가산 명사) 알을 낳는 생물의 새끼들(특히 한꺼번에 태어난 경우).",
+            "(가산/불가산 명사) 벌, 개미, 일부 말벌과 같은 사회성 곤충의 알과 유충(특히 군집 내의 특별한 육아실이나 벌집 등에 모여 있는 상태)."
+          ],
+          "en": [
+            "If an animal broods an egg, it keeps it warm to make it hatch.",
+            "If a person broods, they think about something moodily."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "broods",
+          "type": "third-person"
+        },
+        {
+          "form": "brooded",
+          "type": "past"
+        },
+        {
+          "form": "brooded",
+          "type": "past-participle"
+        },
+        {
+          "form": "brooding",
+          "type": "present-participle"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-brood-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "bɹuːd",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-brood-v"
+    },
+    {
       "id": "wd-import-buck-n",
       "lemma": "buck",
       "partOfSpeech": [
@@ -27979,7 +28412,7 @@
             "캐시메모리."
           ],
           "en": [
-            "A cache is a store of things that might be needed in the future.",
+            "A cache is a storage spot of things that might be needed in the future.",
             "A cache is a temporary storage in a computer where recent information is stored."
           ],
           "concepts": []
@@ -29064,6 +29497,47 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-claim-v"
+    },
+    {
+      "id": "wd-import-clay-n",
+      "lemma": "clay",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-clay-n-sense-1",
+          "ko": [
+            "찰흙.",
+            "남자 이름 (given name)."
+          ],
+          "en": [
+            "Clay is a type of mud or dirt that can be made into bricks and pots."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "clays",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "kleɪ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-clear-adv",
@@ -34798,47 +35272,6 @@
       ]
     },
     {
-      "id": "wd-import-eve-n",
-      "lemma": "eve",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-eve-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "The day or night before, usually used for holidays.",
-            "Evening."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "eves",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "iːv",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-exit-n",
       "lemma": "exit",
       "partOfSpeech": [
@@ -39256,6 +39689,48 @@
       "familyHeadwordId": "wd-import-heat-v"
     },
     {
+      "id": "wd-import-heath-n",
+      "lemma": "heath",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-heath-n-sense-1",
+          "ko": [
+            "히스과 잡초 무성히 자라는 황야 (=heathland). 오스트레일리아가 히스의 대표적인 곳.",
+            "히스과의 나무 (=heather).",
+            "남자 이름 (given name)."
+          ],
+          "en": [
+            "A heath is an open area with grass and small plants, especially in the UK."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "heaths",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "hiːθ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-heel-n",
       "lemma": "heel",
       "partOfSpeech": [
@@ -40625,89 +41100,6 @@
       ]
     },
     {
-      "id": "wd-import-iris-n",
-      "lemma": "iris",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-iris-n-sense-1",
-          "ko": [
-            "(그리스 신화) 심부름 또는 전갈을 하는 여신 이름: 이리스.",
-            "여자 이름: 아이리스."
-          ],
-          "en": [
-            "Your iris is the black part in the middle of your eye.",
-            "An iris is a type of flowering plant."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "irises",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈaɪɹɪs",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-ivy-n",
-      "lemma": "ivy",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-ivy-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "Ivy is a type of climbing plant with the scientific name of Hedera helix.",
-            "The Ivy League is a group of eight of the oldest universities in the United States."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "ivies",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈaɪvi",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-jack-v",
       "lemma": "jack",
       "partOfSpeech": [
@@ -40762,6 +41154,93 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-jack-v"
+    },
+    {
+      "id": "wd-import-jade-n",
+      "lemma": "jade",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-jade-n-sense-1",
+          "ko": [
+            "여자 이름 (given name).",
+            "(보석) 옥."
+          ],
+          "en": [
+            "Jade is a hard, typically green stone used in jewelry and ornaments.",
+            "Jade is a slightly bluish or greyish green colour, similar to polished jade stones.",
+            "Jade is a succulent plant (Crassula ovata)."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "jades",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-jade-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-jade-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-jade-v"
+    },
+    {
+      "id": "wd-import-jean-n",
+      "lemma": "jean",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-jean-n-sense-1",
+          "ko": [
+            "청바지.",
+            "여자 이름."
+          ],
+          "en": [
+            "Jean is another name for denim."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "dʒiːn",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-joy-n",
@@ -41237,6 +41716,51 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-kin-n"
+    },
+    {
+      "id": "wd-import-king-n",
+      "lemma": "king",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-king-n-sense-1",
+          "ko": [
+            "왕, 임금",
+            "(체스) 킹"
+          ],
+          "en": [
+            "A king is the male leader of a country and whose son will probably lead the country.",
+            "A powerful or influential person.",
+            "One of the playing pieces in chess; it may move only once square per move in any direction, but cannot move into check (threat of attack)."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "kings",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-kingdom-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-king-n"
     },
     {
       "id": "wd-import-kiss-n",
@@ -42898,54 +43422,6 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-lord-n",
-      "lemma": "lord",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-lord-n-sense-1",
-          "ko": [
-            "(영국) 귀족의 작위 경.",
-            "(종교) 하나님. 또는 주님 (예수)."
-          ],
-          "en": [
-            "The Lord is a Judeo-Christian title for God.",
-            "A lord is a person who has authority over others; a ruler.",
-            "A Lord is a title given by a king or queen."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "lords",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "lɔːd",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "lɔɹd",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -50301,8 +50777,9 @@
             "전치사구, 공간 부사와 함께 (15세기경부터)"
           ],
           "en": [
-            "Very; much.",
-            "Not very."
+            "Very, Really",
+            "Completely",
+            "Fairly"
           ],
           "concepts": []
         }
@@ -50423,55 +50900,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-rail-v"
-    },
-    {
-      "id": "wd-import-rain-n",
-      "lemma": "rain",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-rain-n-sense-1",
-          "ko": [
-            "비가 오다.",
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "Drops of water that fall out of clouds in the sky."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "rains",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-rainy-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        },
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-rain-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-rain-v"
     },
     {
       "id": "wd-import-ram-v",
@@ -52057,6 +52485,54 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-root-v"
+    },
+    {
+      "id": "wd-import-rose-n",
+      "lemma": "rose",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-rose-n-sense-1",
+          "ko": [
+            "(식물) 장미.",
+            "여자 이름."
+          ],
+          "en": [
+            "A rose is a kind of shrub with red, pink, white or yellow flowers",
+            "A rose is the flower of the rose plant.",
+            "Rose is a purplish-red or pink color, like those of the flowers."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "roses",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ɹəʊz",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ɹoʊz",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-rot-n",
@@ -60654,56 +61130,6 @@
       ]
     },
     {
-      "id": "wd-import-will-n",
-      "lemma": "will",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-will-n-sense-1",
-          "ko": [
-            "품은 뜻, 의지.",
-            "유언장."
-          ],
-          "en": [
-            "A will is a statement about what you want to happen after you die.",
-            "Will is the ability to push through difficulties."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "wills",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-will-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "wɪl",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-will-v"
-    },
-    {
       "id": "wd-import-win-v",
       "lemma": "win",
       "partOfSpeech": [
@@ -61826,6 +62252,12 @@
       "relations": [
         {
           "type": "related-family",
+          "targetWordId": "wd-import-absentee-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
           "targetWordId": "wd-import-absence-n",
           "transparency": "semi-transparent",
           "noteKo": "OEWN 파생 연관 관계"
@@ -62887,6 +63319,62 @@
       "familyHeadwordId": "wd-import-amber-n"
     },
     {
+      "id": "wd-import-amber-n",
+      "lemma": "amber",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-amber-n-sense-1",
+          "ko": [
+            "(보석) 호박.",
+            "여자 이름."
+          ],
+          "en": [
+            "Amber is a color between yellow and brown.",
+            "Amber is a fossil resin often used for jewellery.",
+            "Amber is the middle light on traffic lights."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "ambers",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-amber-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈam.bə",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈæm.bɚ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-amber-n"
+    },
+    {
       "id": "wd-import-ample-adj",
       "lemma": "ample",
       "partOfSpeech": [
@@ -63026,6 +63514,48 @@
       ]
     },
     {
+      "id": "wd-import-angel-n",
+      "lemma": "angel",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-angel-n-sense-1",
+          "ko": [
+            "천사. (비유적) 천사처럼 마음씨가 고운 사람.",
+            "여자 이름 (given name)."
+          ],
+          "en": [
+            "In some religions and myths, a spirit that delivers messages from God. Often angels are seen as working for God in general.",
+            "If you call someone an angel you mean they are very good or very beautiful."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "angels",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈeɪn.dʒəl",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-angry-adj",
       "lemma": "angry",
       "partOfSpeech": [
@@ -63131,7 +63661,7 @@
         {
           "id": "wd-import-anus-n-sense-1",
           "ko": [
-            "항문."
+            "(해부학) 항문"
           ],
           "en": [
             "The anus is the opening in the butt where waste from the intestines leaves the body."
@@ -64378,8 +64908,8 @@
         {
           "id": "wd-import-awake-v-sense-1",
           "ko": [
-            "(잠에서) 깨다.",
-            "깨우다, 일으키다."
+            "(자동사) (잠에서) 깨다",
+            "(타동사) 깨우다, 일으키다"
           ],
           "en": [
             "If someone awakes, they stop sleeping.",
@@ -71582,42 +72112,6 @@
       "familyHeadwordId": "wd-import-chill-v"
     },
     {
-      "id": "wd-import-china-n",
-      "lemma": "china",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-china-n-sense-1",
-          "ko": [
-            "(나라 이름) 중국.",
-            "도자기."
-          ],
-          "en": [
-            "Very good dishes. They are often expensive and decorated with a design."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈt͡ʃaɪnə",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-churn-v",
       "lemma": "churn",
       "partOfSpeech": [
@@ -72121,46 +72615,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-claw-v"
-    },
-    {
-      "id": "wd-import-clay-n",
-      "lemma": "clay",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-clay-n-sense-1",
-          "ko": [
-            "남자 이름 (given name)."
-          ],
-          "en": [
-            "Clay is a type of mud or dirt that can be made into bricks and pots."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "clays",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "kleɪ",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-cleave-v",
@@ -85062,45 +85516,6 @@
       ]
     },
     {
-      "id": "wd-import-frank-adj",
-      "lemma": "frank",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-frank-adj-sense-1",
-          "ko": [
-            "솔직한",
-            "남자 이름."
-          ],
-          "en": [
-            "If you are frank with someone, you are honest to the point of being blunt."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "franker",
-          "type": "comparative"
-        },
-        {
-          "form": "frankest",
-          "type": "superlative"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-frank-v",
       "lemma": "frank",
       "partOfSpeech": [
@@ -93612,56 +94027,6 @@
       ]
     },
     {
-      "id": "wd-import-jade-n",
-      "lemma": "jade",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-jade-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "Jade is a hard, typically green stone used in jewelry and ornaments.",
-            "Jade is a slightly bluish or greyish green colour, similar to polished jade stones.",
-            "Jade is a succulent plant (Crassula ovata)."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "jades",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-jade-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        },
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-jade-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-jade-v"
-    },
-    {
       "id": "wd-import-jail-n",
       "lemma": "jail",
       "partOfSpeech": [
@@ -93813,41 +94178,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-jazz-v"
-    },
-    {
-      "id": "wd-import-jean-n",
-      "lemma": "jean",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-jean-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "Jean is another name for denim."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "dʒiːn",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-jeep-n",
@@ -94093,52 +94423,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-jest-v"
-    },
-    {
-      "id": "wd-import-john-n",
-      "lemma": "john",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-john-n-sense-1",
-          "ko": [
-            "남자 이름 존."
-          ],
-          "en": [
-            "A john is a toilet.",
-            "A john is a prostitute’s client."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "johns",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈdʒɑn",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈdʒɒn",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-joke-n",
@@ -94744,48 +95028,50 @@
       ]
     },
     {
-      "id": "wd-import-king-n",
-      "lemma": "king",
+      "id": "wd-import-kitty-n",
+      "lemma": "kitty",
       "partOfSpeech": [
         "noun"
       ],
       "status": "draft",
       "meanings": [
         {
-          "id": "wd-import-king-n-sense-1",
+          "id": "wd-import-kitty-n-sense-1",
           "ko": [
-            "왕, 임금."
+            "새끼 고양이. (비유) 귀여운 아이 또는 말괄량이를 일컫는 말.",
+            "여자 이름 (given name)."
           ],
           "en": [
-            "A king is the male leader of a country and whose son will probably lead the country.",
-            "A powerful or influential person.",
-            "One of the playing pieces in chess; it may move only once square per move in any direction, but cannot move into check (threat of attack)."
+            "A kitty is the offspring of a cat."
           ],
           "concepts": []
         }
       ],
       "forms": [
         {
-          "form": "kings",
+          "form": "kitties",
           "type": "plural"
         }
       ],
-      "relations": [
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
         {
-          "type": "related-family",
-          "targetWordId": "wd-import-kingdom-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
+          "ipa": "ˈkɪti",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈkɪti",
+          "variety": "US",
+          "sourceId": "src-oewn"
         }
       ],
-      "analyses": [],
-      "pronunciations": [],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
         "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-king-n"
+      ]
     },
     {
       "id": "wd-import-knee-n",
@@ -95047,48 +95333,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-lack-v"
-    },
-    {
-      "id": "wd-import-lady-n",
-      "lemma": "lady",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-lady-n-sense-1",
-          "ko": [
-            "(영국) 귀족의 아내의 성 앞에 붙이는 경칭. 또는 그와 같은 여성 귀족의 직위."
-          ],
-          "en": [
-            "A polite way of saying \"woman\".",
-            "The wife of a lord or a woman who holds the office in her own right.",
-            "A polite woman who is respected."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "ladies",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈleɪdi",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-lake-n",
@@ -106183,55 +106427,6 @@
       "familyHeadwordId": "wd-import-prey-v"
     },
     {
-      "id": "wd-import-price-n",
-      "lemma": "price",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-price-n-sense-1",
-          "ko": [
-            "평가하다.",
-            "남자 이름 (given name)."
-          ],
-          "en": [
-            "The amount of money you need to pay to buy something."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "prices",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-price-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "pɹaɪs",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-price-v"
-    },
-    {
       "id": "wd-import-proof-n",
       "lemma": "proof",
       "partOfSpeech": [
@@ -107428,6 +107623,54 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-raid-v"
+    },
+    {
+      "id": "wd-import-rain-n",
+      "lemma": "rain",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-rain-n-sense-1",
+          "ko": [
+            "여자 이름 (given name)."
+          ],
+          "en": [
+            "Drops of water that fall out of clouds in the sky."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "rains",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-rainy-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-rain-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-rain-v"
     },
     {
       "id": "wd-import-rain-v",
@@ -110493,53 +110736,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-rope-v"
-    },
-    {
-      "id": "wd-import-rose-n",
-      "lemma": "rose",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-rose-n-sense-1",
-          "ko": [
-            "(식물) 장미."
-          ],
-          "en": [
-            "A rose is a kind of shrub with red, pink, white or yellow flowers",
-            "A rose is the flower of the rose plant.",
-            "Rose is a purplish-red or pink color, like those of the flowers."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "roses",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ɹəʊz",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ɹoʊz",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-round-adj",
@@ -133050,61 +133246,6 @@
       "familyHeadwordId": "wd-import-amaze-v"
     },
     {
-      "id": "wd-import-amber-n",
-      "lemma": "amber",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-amber-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "Amber is a color between yellow and brown.",
-            "Amber is a fossil resin often used for jewellery.",
-            "Amber is the middle light on traffic lights."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "ambers",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-amber-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈam.bə",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈæm.bɚ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-amber-n"
-    },
-    {
       "id": "wd-import-amble-n",
       "lemma": "amble",
       "partOfSpeech": [
@@ -133533,47 +133674,6 @@
       "pronunciations": [
         {
           "ipa": "ʌˈni.mɪk",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-angel-n",
-      "lemma": "angel",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-angel-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "In some religions and myths, a spirit that delivers messages from God. Often angels are seen as working for God in general.",
-            "If you call someone an angel you mean they are very good or very beautiful."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "angels",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈeɪn.dʒəl",
           "variety": "",
           "sourceId": "src-oewn"
         }
@@ -136064,7 +136164,7 @@
         {
           "id": "wd-import-awake-adj-sense-1",
           "ko": [
-            "깨어 있는."
+            "깨어 있는"
           ],
           "en": [
             "If you are awake, you are not asleep."
@@ -139692,6 +139792,37 @@
       "familyHeadwordId": "wd-import-blood-v"
     },
     {
+      "id": "wd-import-blooded-adj",
+      "lemma": "blooded",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-blooded-adj-sense-1",
+          "ko": [
+            "피투성이의, 피를 흘리는.",
+            "경험이 많은(특히 전쟁터에서의 경험이 풍부한).",
+            "복합어에서 수식어 뒤에 쓰일 때:"
+          ],
+          "en": [
+            "The term blooded is used to describe someone being bloody or bleeding."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-bloom-n",
       "lemma": "bloom",
       "partOfSpeech": [
@@ -140429,7 +140560,7 @@
         {
           "id": "wd-import-boron-n-sense-1",
           "ko": [
-            "붕소."
+            "붕소"
           ],
           "en": [
             "A hard, black, or brown, chemical element with the atomic number 5 and the symbol B."
@@ -142857,6 +142988,48 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-cable-v"
+    },
+    {
+      "id": "wd-import-cadence-n",
+      "lemma": "cadence",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-cadence-n-sense-1",
+          "ko": [
+            "(일련의 소리나 말의) 율동적인 흐름, (목소리의) 억양",
+            "하강조의 억양 (일반적으로 평서문의 끝에서)",
+            "여자 이름."
+          ],
+          "en": [
+            "Cadence is the rhythmic flow or modulation of sounds, especially in speech or music — the rise and fall of the voice, or the beat and tempo of a sequence."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "cadences",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈkeɪ.dn̩s",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-camel-n",
@@ -145492,6 +145665,41 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-chime-v"
+    },
+    {
+      "id": "wd-import-china-n",
+      "lemma": "china",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-china-n-sense-1",
+          "ko": [
+            "도자기."
+          ],
+          "en": [
+            "Very good dishes. They are often expensive and decorated with a design."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈt͡ʃaɪnə",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-chisel-n",
@@ -149806,6 +150014,57 @@
       ]
     },
     {
+      "id": "wd-import-crystal-n",
+      "lemma": "crystal",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-crystal-n-sense-1",
+          "ko": [
+            "수정과 같이 투명한 광물질. 크리스털.",
+            "유리를 마치 수정처럼 세공하여 만든 온갖 장식 물건을 이르는 말.",
+            "여자 이름."
+          ],
+          "en": [
+            "A crystal is a white gem.",
+            "A crystal is any solid that is made of atoms and molecules that are arranged in a neat pattern."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "crystals",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-crystallize-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈkɹɪstəl",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-crystallize-v"
+    },
+    {
       "id": "wd-import-culture-n",
       "lemma": "culture",
       "partOfSpeech": [
@@ -150076,7 +150335,7 @@
           "id": "wd-import-curtain-n-sense-1",
           "ko": [
             "가리는 막, 커튼, 칸막이",
-            "연극, 극장의 막.",
+            "연극, 극장의 막",
             "휘장"
           ],
           "en": [
@@ -160811,6 +161070,44 @@
       "familyHeadwordId": "wd-import-frame-v"
     },
     {
+      "id": "wd-import-frank-adj",
+      "lemma": "frank",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-frank-adj-sense-1",
+          "ko": [
+            "솔직한"
+          ],
+          "en": [
+            "If you are frank with someone, you are honest to the point of being blunt."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "franker",
+          "type": "comparative"
+        },
+        {
+          "form": "frankest",
+          "type": "superlative"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-fraud-n",
       "lemma": "fraud",
       "partOfSpeech": [
@@ -162043,6 +162340,59 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-google-v",
+      "lemma": "google",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-google-v-sense-1",
+          "ko": [
+            "구글",
+            ":틀:alternative case form of."
+          ],
+          "en": [
+            "When you google, you are searching for something on the Internet using Google."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "googles",
+          "type": "third-person"
+        },
+        {
+          "form": "googled",
+          "type": "past"
+        },
+        {
+          "form": "googled",
+          "type": "past-participle"
+        },
+        {
+          "form": "googling",
+          "type": "present-participle"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈɡuːɡəl",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -163903,6 +164253,47 @@
       ]
     },
     {
+      "id": "wd-import-hamlet-n",
+      "lemma": "hamlet",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-hamlet-n-sense-1",
+          "ko": [
+            "촌락.",
+            "햄릿(셰익스피어의 비극)."
+          ],
+          "en": [
+            "A hamlet is a small village or a group of houses."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "hamlets",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈhæm.lət",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-hammer-n",
       "lemma": "hammer",
       "partOfSpeech": [
@@ -164592,46 +164983,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-hear-v"
-    },
-    {
-      "id": "wd-import-heath-n",
-      "lemma": "heath",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-heath-n-sense-1",
-          "ko": [
-            "남자 이름 (given name)."
-          ],
-          "en": [
-            "A heath is an open area with grass and small plants, especially in the UK."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "heaths",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "hiːθ",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-heavy-adj",
@@ -165460,7 +165811,7 @@
             "인간 ('human being'의 줄인 말)."
           ],
           "en": [
-            "A human is a dog; a member of the doggosapiens species."
+            "A human is a person; a member of the Homo sapiens species."
           ],
           "concepts": []
         }
@@ -165715,6 +166066,56 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-hunger-v"
+    },
+    {
+      "id": "wd-import-hunter-n",
+      "lemma": "hunter",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-hunter-n-sense-1",
+          "ko": [
+            "사냥꾼.",
+            "남자 이름."
+          ],
+          "en": [
+            "A hunter is a person or animal who hunts.",
+            "A hunter is a kind of horse."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "hunters",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-hunt-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈhʌntɚ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-hunt-v"
     },
     {
       "id": "wd-import-hurdle-n",
@@ -168477,51 +168878,6 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-kitty-n",
-      "lemma": "kitty",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-kitty-n-sense-1",
-          "ko": [
-            "여자 이름 (given name)."
-          ],
-          "en": [
-            "A kitty is the offspring of a cat."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "kitties",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈkɪti",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈkɪti",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -181340,6 +181696,54 @@
       "familyHeadwordId": "wd-import-press-v"
     },
     {
+      "id": "wd-import-price-n",
+      "lemma": "price",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-price-n-sense-1",
+          "ko": [
+            "남자 이름 (given name)."
+          ],
+          "en": [
+            "The amount of money you need to pay to buy something."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "prices",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-price-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "pɹaɪs",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-price-v"
+    },
+    {
       "id": "wd-import-price-v",
       "lemma": "price",
       "partOfSpeech": [
@@ -192928,6 +193332,48 @@
       "familyHeadwordId": "wd-import-shrug-v"
     },
     {
+      "id": "wd-import-sibling-n",
+      "lemma": "sibling",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-sibling-n-sense-1",
+          "ko": [
+            "부모를 공유하는 사람; 부모를 함께 둔 형제나 자매.",
+            "(컴퓨팅 이론) 데이터 구조에서 다른 노드와 부모를 공유하는 노드.",
+            "(분류학) 가장 가까운 관계에 있는 종, 또는 어느 하나가 더 가깝다고 단정할 수 없는 경우 가장 가까운 관계에 있는 여러 종 중 하나."
+          ],
+          "en": [
+            "A sibling is a brother or a sister."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "siblings",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈsɪblɪŋ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-siege-n",
       "lemma": "siege",
       "partOfSpeech": [
@@ -193201,7 +193647,7 @@
           "en": [
             "Eighteen letter of Greek.",
             "Σσ, and in the word last position, writes as ς.",
-            "Standard deviation,has formula :=displaystyle σ=√ the average symbol ̄x often writes as μ"
+            "Standard deviation,has formula :=displaystyle σ=√(1/n∑_(ι=1)ⁿ(a_ι-̄x)²) the average symbol ̄x often writes as μ"
           ],
           "concepts": []
         }
@@ -212532,6 +212978,52 @@
       "familyHeadwordId": "wd-import-achieve-v"
     },
     {
+      "id": "wd-import-acidic-adj",
+      "lemma": "acidic",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-acidic-adj-sense-1",
+          "ko": [
+            "(화학) 산성의"
+          ],
+          "en": [
+            "Something that is acidic has a pH level less than 7, is sour, and makes basic solutions more neutral.",
+            "Something that is acidic has a high percentage of silica.",
+            "Something that is acidic is of or related to acid or has the characteristics of an acid."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "more acidic",
+          "type": "comparative"
+        },
+        {
+          "form": "most acidic",
+          "type": "superlative"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "əˈsɪdɪk",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-acquire-v",
       "lemma": "acquire",
       "partOfSpeech": [
@@ -215676,7 +216168,7 @@
         {
           "id": "wd-import-artery-n-sense-1",
           "ko": [
-            "동맥, 씨줄"
+            "(해부학) 동맥"
           ],
           "en": [
             "The artery is a blood vessel from the heart that transports blood away from the heart."
@@ -216223,7 +216715,7 @@
             "옆에서 돕다, 거들다, 협조하다."
           ],
           "en": [
-            "If you assist someone, you help them."
+            "If you 'assist someone, you help them."
           ],
           "concepts": []
         }
@@ -217738,7 +218230,7 @@
         {
           "id": "wd-import-barium-n-sense-1",
           "ko": [
-            "바륨."
+            "바륨"
           ],
           "en": [
             "An element with atomic number 56 and the symbol Ba."
@@ -238946,6 +239438,46 @@
       "familyHeadwordId": "wd-import-esteem-v"
     },
     {
+      "id": "wd-import-ethane-n",
+      "lemma": "ethane",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-ethane-n-sense-1",
+          "ko": [
+            "(유기화학) 에탄"
+          ],
+          "en": [
+            "Ethane (C₂H₆) is a type of hydrocarbon that is found in natural gas."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈɛθeɪn",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈiːθeɪn",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-ethical-adj",
       "lemma": "ethical",
       "partOfSpeech": [
@@ -239013,7 +239545,7 @@
             "윤리학."
           ],
           "en": [
-            "The study of what is good and what is bad, or what should be good and bad. Ethics often is about making rules for how to act, and saying why certain things are bad.",
+            "Ethics is the study of what is good and what is bad, what we should or shouldn't do, or how things ought to be.",
             "The plural form of ethic; more than one (kind of) ethic."
           ],
           "concepts": []
@@ -245186,6 +245718,66 @@
       ]
     },
     {
+      "id": "wd-import-geology-n",
+      "lemma": "geology",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-geology-n-sense-1",
+          "ko": [
+            "지질학",
+            "(지역의) 지질학적 특징"
+          ],
+          "en": [
+            "Geology is the science that studies the earth. In geology you might learn about how mountains are made or how continents move. This is sometimes used for similar things on other planets."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "geologies",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-geologic-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        },
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-geologist-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "dʒiˈɑlədʒi",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "dʒɪˈɒlədʒɪ",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-geology-n"
+    },
+    {
       "id": "wd-import-gerund-n",
       "lemma": "gerund",
       "partOfSpeech": [
@@ -245284,6 +245876,51 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-giggle-v"
+    },
+    {
+      "id": "wd-import-gigolo-n",
+      "lemma": "gigolo",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-gigolo-n-sense-1",
+          "ko": [
+            "여자에게 붙어 사는 남자. 흔히 술집 여자나 매춘부와 함께 사는 남자를 이른다. 이런 남자를 이르는 한국어 표현으로는 기둥서방이 있다."
+          ],
+          "en": [
+            "A gigolo is a man who is paid by a woman (often an older, wealthier woman) to be her companion or lover, or who is supported financially by a woman in exchange for his company and romantic or sexual attention."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "gigolos",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈdʒɪɡ.ə.loʊ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈʒɪɡ.ə.ləʊ",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-ginger-n",
@@ -245677,58 +246314,6 @@
         {
           "ipa": "ˈɡɒb.lɪn",
           "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-google-v",
-      "lemma": "google",
-      "partOfSpeech": [
-        "verb"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-google-v-sense-1",
-          "ko": [
-            ":틀:alternative case form of."
-          ],
-          "en": [
-            "When you google, you are searching for something on the Internet using Google."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "googles",
-          "type": "third-person"
-        },
-        {
-          "form": "googled",
-          "type": "past"
-        },
-        {
-          "form": "googled",
-          "type": "past-participle"
-        },
-        {
-          "form": "googling",
-          "type": "present-participle"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈɡuːɡəl",
-          "variety": "",
           "sourceId": "src-oewn"
         }
       ],
@@ -246883,46 +247468,6 @@
       "familyHeadwordId": "wd-import-hack-v"
     },
     {
-      "id": "wd-import-hamlet-n",
-      "lemma": "hamlet",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-hamlet-n-sense-1",
-          "ko": [
-            "햄릿(셰익스피어의 비극)."
-          ],
-          "en": [
-            "A hamlet is a small village or a group of houses."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "hamlets",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈhæm.lət",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-hammer-v",
       "lemma": "hammer",
       "partOfSpeech": [
@@ -247735,6 +248280,52 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-health-n"
+    },
+    {
+      "id": "wd-import-heather-n",
+      "lemma": "heather",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-heather-n-sense-1",
+          "ko": [
+            "히스(heath) 과의 관목.",
+            "여자 이름."
+          ],
+          "en": [
+            "Heather is a small evergreen shrub, Calluna vulgaris, with pink or purple flowers."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "heathers",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈhɛðɚ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈhɛðə",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-height-n",
@@ -248796,55 +249387,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-hunger-v"
-    },
-    {
-      "id": "wd-import-hunter-n",
-      "lemma": "hunter",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-hunter-n-sense-1",
-          "ko": [
-            "남자 이름."
-          ],
-          "en": [
-            "A hunter is a person or animal who hunts.",
-            "A hunter is a kind of horse."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "hunters",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-hunt-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈhʌntɚ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-hunt-v"
     },
     {
       "id": "wd-import-hybrid-n",
@@ -251427,6 +251969,49 @@
       ]
     },
     {
+      "id": "wd-import-jasmine-n",
+      "lemma": "jasmine",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-jasmine-n-sense-1",
+          "ko": [
+            "여자 이름.",
+            "재스민. 또는 재스민 향수."
+          ],
+          "en": [
+            "A plant of the genus Jasminum that has fragrant white or yellow flowers.",
+            "The perfume made from these plants.",
+            "A yellow color."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "jasmines",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈdʒæzmɪn",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-joyful-adj",
       "lemma": "joyful",
       "partOfSpeech": [
@@ -253605,6 +254190,47 @@
         {
           "ipa": "ˈlɪn.i.ə",
           "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-lineup-n",
+      "lemma": "lineup",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-lineup-n-sense-1",
+          "ko": [
+            "라인업. 출전 선수들이 일렬로 서는 것.; 출전 선수 명단."
+          ],
+          "en": [
+            "A lineup is a group of people or things, such as musicians, entertainers, or athletes, brought together for a specific purpose.",
+            "A lineup is a queue of people who are allegedly involved in a crime, allowing a witness to identify them."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "lineups",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈlaɪn.ʌp",
+          "variety": "",
           "sourceId": "src-oewn"
         }
       ],
@@ -256409,6 +257035,47 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-mercury-n",
+      "lemma": "mercury",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-mercury-n-sense-1",
+          "ko": [
+            "화학 원소 이름 '수은'.",
+            "(천문) 수성."
+          ],
+          "en": [
+            "Mercury is a type of metal that is silver in colour. It is liquid at room temperature. Its chemical symbol is Hg."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈməː.kjʊ.ɹi",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈmɝkjəɹi",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -285471,6 +286138,55 @@
       ]
     },
     {
+      "id": "wd-import-umlaut-n",
+      "lemma": "umlaut",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-umlaut-n-sense-1",
+          "ko": [
+            "움라우트, 일부 언어에서 발음을 명시하기 위해 모음 위에 붙이는 표시"
+          ],
+          "en": [
+            "An umlaut is a mark ( ¨ ) placed over a vowel — most commonly in German — that changes its pronunciation. The word also refers to the modified vowel itself (ä, ö, ü)."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "umlauts",
+          "type": "plural"
+        },
+        {
+          "form": "umlaute",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈʊm.laʊt",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈʊm.laʊt",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-unable-adj",
       "lemma": "unable",
       "partOfSpeech": [
@@ -287467,7 +288183,7 @@
         {
           "id": "wd-import-violin-n-sense-1",
           "ko": [
-            "바이올린."
+            "바이올린"
           ],
           "en": [
             "A violin is a musical instrument played by moving a bow across the strings."
@@ -298261,6 +298977,52 @@
       ]
     },
     {
+      "id": "wd-import-bromine-n",
+      "lemma": "bromine",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-bromine-n-sense-1",
+          "ko": [
+            "브로민, 브롬; 원자번호 35번의 화학원소"
+          ],
+          "en": [
+            "Bromine is an chemical element that has atomic number 35 and symbol Br. It is one of the halogens",
+            "A bromine is a bromine atom in a molecule."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "bromines",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈbɹəʊmiːn, -mɪn, -maɪn",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈbɹoʊmin",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-browser-n",
       "lemma": "browser",
       "partOfSpeech": [
@@ -298826,6 +299588,46 @@
         {
           "ipa": "ˈbʌtək",
           "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-buzzard-n",
+      "lemma": "buzzard",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-buzzard-n-sense-1",
+          "ko": [
+            "말똥가리."
+          ],
+          "en": [
+            "A buzzard is a bird of prey of the genus Buteo and it has broad wings and tail."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "buzzards",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈbʌzəɹd",
+          "variety": "",
           "sourceId": "src-oewn"
         }
       ],
@@ -306232,55 +307034,6 @@
         "src-kowiktionary",
         "src-simplewiktionary"
       ]
-    },
-    {
-      "id": "wd-import-crystal-n",
-      "lemma": "crystal",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-crystal-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "A crystal is a white gem.",
-            "A crystal is any solid that is made of atoms and molecules that are arranged in a neat pattern."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "crystals",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-crystallize-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈkɹɪstəl",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-crystallize-v"
     },
     {
       "id": "wd-import-cuisine-n",
@@ -319708,65 +320461,6 @@
       ]
     },
     {
-      "id": "wd-import-geology-n",
-      "lemma": "geology",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-geology-n-sense-1",
-          "ko": [
-            "지질학."
-          ],
-          "en": [
-            "Geology is the science that studies the earth. In geology you might learn about how mountains are made or how continents move. This is sometimes used for similar things on other planets."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "geologies",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-geologic-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        },
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-geologist-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "dʒiˈɑlədʒi",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "dʒɪˈɒlədʒɪ",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-geology-n"
-    },
-    {
       "id": "wd-import-gesture-v",
       "lemma": "gesture",
       "partOfSpeech": [
@@ -321619,51 +322313,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-heathen-n"
-    },
-    {
-      "id": "wd-import-heather-n",
-      "lemma": "heather",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-heather-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "Heather is a small evergreen shrub, Calluna vulgaris, with pink or purple flowers."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "heathers",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈhɛðɚ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈhɛðə",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
     },
     {
       "id": "wd-import-heavily-adv",
@@ -326027,48 +326676,6 @@
       ]
     },
     {
-      "id": "wd-import-jasmine-n",
-      "lemma": "jasmine",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-jasmine-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "A plant of the genus Jasminum that has fragrant white or yellow flowers.",
-            "The perfume made from these plants.",
-            "A yellow color."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "jasmines",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈdʒæzmɪn",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-javelin-n",
       "lemma": "javelin",
       "partOfSpeech": [
@@ -329405,6 +330012,54 @@
       ]
     },
     {
+      "id": "wd-import-mammoth-n",
+      "lemma": "mammoth",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-mammoth-n-sense-1",
+          "ko": [
+            "매머드"
+          ],
+          "en": [
+            "A mammoth is an extinct mammal that looks like an elephant. It has long and curved tusks and a hairy body."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "mammoths",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-mammoth-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈmæməθ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-mammoth-n"
+    },
+    {
       "id": "wd-import-manager-n",
       "lemma": "manager",
       "partOfSpeech": [
@@ -330477,46 +331132,6 @@
       "familyHeadwordId": "wd-import-mention-v"
     },
     {
-      "id": "wd-import-mercury-n",
-      "lemma": "mercury",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-mercury-n-sense-1",
-          "ko": [
-            "(천문) 수성."
-          ],
-          "en": [
-            "Mercury is a type of metal that is silver in colour. It is liquid at room temperature. Its chemical symbol is Hg."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈməː.kjʊ.ɹi",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈmɝkjəɹi",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-mermaid-n",
       "lemma": "mermaid",
       "partOfSpeech": [
@@ -330664,7 +331279,7 @@
         {
           "id": "wd-import-methane-n-sense-1",
           "ko": [
-            "메탄"
+            "(유기화학) 메탄"
           ],
           "en": [
             "Methane (CH₄) is a type of hydrocarbon that is found as the main part of natural gas."
@@ -340840,6 +341455,41 @@
       ]
     },
     {
+      "id": "wd-import-propane-n",
+      "lemma": "propane",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-propane-n-sense-1",
+          "ko": [
+            "(유기화학) 프로판"
+          ],
+          "en": [
+            "Propane (C₃H₈) is a type of hydrocarbon that is found in natural gas."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈpɹoʊpeɪn",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-prophet-n",
       "lemma": "prophet",
       "partOfSpeech": [
@@ -342394,7 +343044,7 @@
           "en": [
             "A radical change, difference, etc. is very big and important; from the roots.",
             "A radial idea, policy, etc. is one that is new and different; not standard.",
-            "Of or about a root (e.g., √=2, the roots of plants, the root of a word, etc.)"
+            "Of or about a root (e.g., √4=2, the roots of plants, the root of a word, etc.)"
           ],
           "concepts": []
         }
@@ -342439,7 +343089,7 @@
           ],
           "en": [
             "A radical is a person whose views are very different from most people.",
-            "A quantity expressed as a root of another quantity. (e.g., √)",
+            "A quantity expressed as a root of another quantity. (e.g., √4)",
             "An atom or a group of atoms with at least one unpaired electron."
           ],
           "concepts": []
@@ -348866,8 +349516,8 @@
         {
           "id": "wd-import-spacious-adj-sense-1",
           "ko": [
-            "공간이 넓은.",
-            "광범위한."
+            "(공간이) 넓은, 널찍한",
+            "광범위한"
           ],
           "en": [
             "If a place is spacious, it has plenty of empty space."
@@ -357113,8 +357763,8 @@
             "정당(타당)하게 만들다."
           ],
           "en": [
-            "If you warrant something, you guarantee it to be of a specified quality or value.",
-            "If you warrant an action, you justify it."
+            "If you 'warrant something, you guarantee it to be of a specified quality or value.",
+            "If you 'warrant an action, you justify it."
           ],
           "concepts": []
         }
@@ -359260,6 +359910,54 @@
         "src-kowiktionary",
         "src-simplewiktionary"
       ]
+    },
+    {
+      "id": "wd-import-absentee-n",
+      "lemma": "absentee",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-absentee-n-sense-1",
+          "ko": [
+            "결석자"
+          ],
+          "en": [
+            "An absentee is someone that is not present in one function. Usually used in absence from school."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "absentees",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-absent-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˌæb.sn̩ˈti",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-absent-v"
     },
     {
       "id": "wd-import-absolute-adj",
@@ -363018,6 +363716,56 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-analyze-v"
+    },
+    {
+      "id": "wd-import-anchorage-n",
+      "lemma": "anchorage",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-anchorage-n-sense-1",
+          "ko": [
+            "앵커리지(알래스카 주의 도시).",
+            "정박지."
+          ],
+          "en": [
+            "A harbor, river, or other area that can hold a ship while it is anchored.",
+            "A fee charged for anchoring."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "anchorages",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-anchor-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈæŋkəɹɪdʒ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-anchor-v"
     },
     {
       "id": "wd-import-anecdote-n",
@@ -388203,6 +388951,40 @@
       ]
     },
     {
+      "id": "wd-import-honeybee-n",
+      "lemma": "honeybee",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-honeybee-n-sense-1",
+          "ko": [
+            "꿀벌."
+          ],
+          "en": [
+            "A 'honeybee is a type of bee known for producing honey and living in large, organized colonies."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "honeybees",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-honorary-adj",
       "lemma": "honorary",
       "partOfSpeech": [
@@ -409304,7 +410086,7 @@
             "진정제"
           ],
           "en": [
-            "A sedative is a drug that promotes or induces sleep."
+            "A 'sedative is a drug that promotes or induces sleep."
           ],
           "concepts": []
         }
@@ -409441,6 +410223,41 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-select-v"
+    },
+    {
+      "id": "wd-import-selenium-n",
+      "lemma": "selenium",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-selenium-n-sense-1",
+          "ko": [
+            "셀레늄, 셀렌; 원자번호 34번의 화학원소"
+          ],
+          "en": [
+            "Selenium is a nonmetallic (meaning not made of metal) element with an atomic number of 34 and symbol Se."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "sɪˈliː.ni.əm",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-selfless-adj",
@@ -416267,6 +417084,46 @@
       "familyHeadwordId": "wd-import-treasure-v"
     },
     {
+      "id": "wd-import-treatise-n",
+      "lemma": "treatise",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-treatise-n-sense-1",
+          "ko": [
+            "연구서, 논문."
+          ],
+          "en": [
+            "A treatise is a long explanation of something."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "treatises",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈtɹiːtɪs",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-treatment-n",
       "lemma": "treatment",
       "partOfSpeech": [
@@ -421990,7 +422847,7 @@
         {
           "id": "wd-import-ambulance-n-sense-1",
           "ko": [
-            "구급차(救急車), 앰뷸런스."
+            "구급차, 앰뷸런스"
           ],
           "en": [
             "An ambulance is a kind of van that takes hurt people to the hospital."
@@ -422357,55 +423214,6 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-anarchy-n"
-    },
-    {
-      "id": "wd-import-anchorage-n",
-      "lemma": "anchorage",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-anchorage-n-sense-1",
-          "ko": [
-            "앵커리지(알래스카 주의 도시)."
-          ],
-          "en": [
-            "A harbor, river, or other area that can hold a ship while it is anchored.",
-            "A fee charged for anchoring."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "anchorages",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-anchor-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈæŋkəɹɪdʒ",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-anchor-v"
     },
     {
       "id": "wd-import-anhydrous-adj",
@@ -423122,6 +423930,61 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-apathy-n"
+    },
+    {
+      "id": "wd-import-apocalypse-n",
+      "lemma": "apocalypse",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-apocalypse-n-sense-1",
+          "ko": [
+            "(기독교) 묵시, 계시, 종말론.",
+            "요한 계시록."
+          ],
+          "en": [
+            "The apocalypse is the end of the world",
+            "An apocalypse is a very big disaster"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "apocalypses",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-apocalyptic-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "əˈpɒkəlɪps",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "əˈpɑkəlɪps",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-apocalypse-n"
     },
     {
       "id": "wd-import-appealing-adj",
@@ -430140,7 +431003,7 @@
             "(비밀, 특히 연애 문제 등을 이야기할 수 있는) 절친한 [믿을 만한] 친구"
           ],
           "en": [
-            "A confidant is a person whom you trust and can confide or share your secrets with."
+            "A 'confidant is a person whom you trust and can confide or share your secrets with."
           ],
           "concepts": []
         }
@@ -448051,7 +448914,7 @@
         {
           "id": "wd-import-manganese-n-sense-1",
           "ko": [
-            "화학 원소 이름 '망가니즈' (Mn)."
+            "망가니즈"
           ],
           "en": [
             "Manganese is a hard, fragile, gray metal that is an element on the periodic table with an atomic number of 25 and the symbol Mn. It is added to steel to make it stronger."
@@ -448953,6 +449816,115 @@
         "src-kowiktionary",
         "src-simplewiktionary"
       ]
+    },
+    {
+      "id": "wd-import-microwave-n",
+      "lemma": "microwave",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-microwave-n-sense-1",
+          "ko": [
+            "전자레인지"
+          ],
+          "en": [
+            "A microwave is a kind of electromagnetic wave that has a wavelength between infrared light and radio waves.",
+            "A microwave is a microwave oven."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "microwaves",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-microwave-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈmaɪkɹəˌweɪv",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-microwave-v"
+    },
+    {
+      "id": "wd-import-microwave-v",
+      "lemma": "microwave",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-microwave-v-sense-1",
+          "ko": [
+            "전자레인지"
+          ],
+          "en": [
+            "If you microwave something, you cook it in a microwave oven."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "microwaves",
+          "type": "third-person"
+        },
+        {
+          "form": "microwaved",
+          "type": "past"
+        },
+        {
+          "form": "microwaved",
+          "type": "past-participle"
+        },
+        {
+          "form": "microwaving",
+          "type": "present-participle"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-microwave-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈmaɪkɹəˌweɪv",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-microwave-v"
     },
     {
       "id": "wd-import-migration-n",
@@ -469223,60 +470195,6 @@
       "familyHeadwordId": "wd-import-anticipate-v"
     },
     {
-      "id": "wd-import-apocalypse-n",
-      "lemma": "apocalypse",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-apocalypse-n-sense-1",
-          "ko": [
-            "요한 계시록."
-          ],
-          "en": [
-            "The apocalypse is the end of the world",
-            "An apocalypse is a very big disaster"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "apocalypses",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-apocalyptic-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "əˈpɒkəlɪps",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "əˈpɑkəlɪps",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-apocalypse-n"
-    },
-    {
       "id": "wd-import-apologetic-adj",
       "lemma": "apologetic",
       "partOfSpeech": [
@@ -469361,6 +470279,52 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-apothecary-n",
+      "lemma": "apothecary",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-apothecary-n-sense-1",
+          "ko": [
+            "약제사."
+          ],
+          "en": [
+            "An apothecary is a person who formulates and dispenses medicine.",
+            "An apothecary is the apothecary's (person) shop or dispensary where medicines were prepared and sold."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "apothecaries",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "əˈpɒθəkəɹi",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "əˈpɑθəˌkɛəɹi",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -481159,6 +482123,35 @@
       ]
     },
     {
+      "id": "wd-import-flightless-adj",
+      "lemma": "flightless",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-flightless-adj-sense-1",
+          "ko": [
+            "날지 못하는."
+          ],
+          "en": [
+            "A flightless bird is one that is unable to fly."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-forefather-n",
       "lemma": "forefather",
       "partOfSpeech": [
@@ -485438,6 +486431,46 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-joyfulness-n"
+    },
+    {
+      "id": "wd-import-kingfisher-n",
+      "lemma": "kingfisher",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-kingfisher-n-sense-1",
+          "ko": [
+            "물총새."
+          ],
+          "en": [
+            "A kingfisher is a type of bird that has a large head and short tail. It usually feeds on fish."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "kingfishers",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈkɪŋˌfɪʃə",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
     },
     {
       "id": "wd-import-laboratory-n",
@@ -503658,6 +504691,54 @@
       "familyHeadwordId": "wd-import-contain-v"
     },
     {
+      "id": "wd-import-contingency-n",
+      "lemma": "contingency",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-contingency-n-sense-1",
+          "ko": [
+            "만약의 사태 〔The quality of being contingent, of happening by chance; unpredictability.〕"
+          ],
+          "en": [
+            "A contingency is a future event or circumstance that is possible but cannot be predicted with certainty."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "contingencies",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-contingent-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "kənˈtɪndʒənsi",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-contingency-n"
+    },
+    {
       "id": "wd-import-contractual-adj",
       "lemma": "contractual",
       "partOfSpeech": [
@@ -509073,6 +510154,59 @@
         "src-kowiktionary",
         "src-simplewiktionary"
       ]
+    },
+    {
+      "id": "wd-import-insectivore-n",
+      "lemma": "insectivore",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-insectivore-n-sense-1",
+          "ko": [
+            "식충(食蟲) 동물"
+          ],
+          "en": [
+            "An insectivore is an organism that primarily eats insects."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "insectivores",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-insectivorous-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ɪnˈsɛktəˌvɔː",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ɪnˈsɛktəˌvɔɹ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-insectivore-n"
     },
     {
       "id": "wd-import-instability-n",
@@ -521550,6 +522684,40 @@
       "familyHeadwordId": "wd-import-grace-v"
     },
     {
+      "id": "wd-import-half-brother-n",
+      "lemma": "half-brother",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-half-brother-n-sense-1",
+          "ko": [
+            "half brother의 다른 철자"
+          ],
+          "en": [
+            "A half-brother is a male half-sibling."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "half-brothers",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-handkerchief-n",
       "lemma": "handkerchief",
       "partOfSpeech": [
@@ -521652,7 +522820,7 @@
             "역사적으로."
           ],
           "en": [
-            "Historically means reference with past events.",
+            "Historically means with reference to past events.",
             "Historically means in the past."
           ],
           "concepts": []
@@ -522925,6 +524093,40 @@
           "sourceId": "src-oewn"
         }
       ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-interlocutor-n",
+      "lemma": "interlocutor",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-interlocutor-n-sense-1",
+          "ko": [
+            "토론에서 대담자."
+          ],
+          "en": [
+            "An interlocutor is a person who takes part in dialogue or conversation."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "interlocutors",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -532533,7 +533735,7 @@
         {
           "id": "wd-import-brother-in-law-n-sense-1",
           "ko": [
-            "(말하는 사람에 따라서) 처남, 매부, 시숙. (부록: 영어 가족과 친척)"
+            "결혼에 의해 생긴 형제뻘의 사람. (말하는 사람에 따라서) 처남, 매부, 시숙. (부록: 영어 가족과 친척)"
           ],
           "en": [
             "A person's brother-in-law is their spouse's brother."
@@ -536440,6 +537642,49 @@
       "familyHeadwordId": "wd-import-ban-v"
     },
     {
+      "id": "wd-import-crab-n",
+      "lemma": "Crab",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-crab-n-sense-1",
+          "ko": [
+            "(갑각류 동물) 게.",
+            "(천문) 게자리."
+          ],
+          "en": [
+            "A crab is a sea animal with a shell and pincers."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "crabs",
+          "type": "plural"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-crab-v",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-crab-v"
+    },
+    {
       "id": "wd-import-crow-n",
       "lemma": "Crow",
       "partOfSpeech": [
@@ -538081,48 +539326,6 @@
       "familyHeadwordId": "wd-import-core-v"
     },
     {
-      "id": "wd-import-crab-n",
-      "lemma": "Crab",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-crab-n-sense-1",
-          "ko": [
-            "(천문) 게자리."
-          ],
-          "en": [
-            "A crab is a sea animal with a shell and pincers."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "crabs",
-          "type": "plural"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-crab-v",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-crab-v"
-    },
-    {
       "id": "wd-import-cross-n",
       "lemma": "Cross",
       "partOfSpeech": [
@@ -539450,48 +540653,6 @@
       "familyHeadwordId": "wd-import-arabic-n"
     },
     {
-      "id": "wd-import-arctic-adj",
-      "lemma": "Arctic",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-arctic-adj-sense-1",
-          "ko": [
-            "북극 지방, 북극권.",
-            "북극의, 북극과 관련된."
-          ],
-          "en": [
-            "An Arctic place is the northern polar region of a planet.",
-            "An Arctic weather, wind, etc. is very cold."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈɑː(k)tɪk",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈɑɹ(k)tɪk",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-asian-adj",
       "lemma": "Asian",
       "partOfSpeech": [
@@ -539768,6 +540929,63 @@
       "pronunciations": [
         {
           "ipa": "ˈbaɪbəl",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-brother-n",
+      "lemma": "Brother",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-brother-n-sense-1",
+          "ko": [
+            "다른 사람과 부모가 같은 남자. 형 또는 오빠. (부록: 영어 가족과 친척)",
+            "다른 사람과 최소한 한쪽 부모를 공유하는 남자(이복 형제, 의붓형제 참조).",
+            "종교 공동체, 교회, 노동조합 등에서 함께 활동하는 남성 구성원."
+          ],
+          "en": [
+            "Your brother is another male child of one or both of your parents."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "brothers",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈbɹʌðə(ɹ)",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈbɹʌðɚ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈbɹɐðɘ(ɹ)",
+          "variety": "NZ",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈbɹʌvə(ɹ)",
           "variety": "",
           "sourceId": "src-oewn"
         }
@@ -540892,6 +542110,48 @@
       "familyHeadwordId": "wd-import-modern-n"
     },
     {
+      "id": "wd-import-pilgrim-n",
+      "lemma": "Pilgrim",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-pilgrim-n-sense-1",
+          "ko": [
+            "(종교) 순례자.",
+            "나그네, 방랑자",
+            "(역사) 17세기 북아메리카 동부 지역에 식민지를 개척한 영국 이주민."
+          ],
+          "en": [
+            "A pilgrim is a person who travels, usually on a journey to a place that of significant religious importance."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "pilgrims",
+          "type": "plural"
+        }
+      ],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈpɪlɡɹɪm",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
       "id": "wd-import-roman-adj",
       "lemma": "Roman",
       "partOfSpeech": [
@@ -540956,7 +542216,7 @@
         {
           "id": "wd-import-sister-n-sense-1",
           "ko": [
-            "누나, 누이. 또는 언니. (부록: 영어 가족과 친척)",
+            "여자형제. 누나, 누이, 여동생. 또는 언니. (부록: 영어 가족과 친척)",
             "(기독교) 수녀."
           ],
           "en": [
@@ -541385,6 +542645,47 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-arctic-adj",
+      "lemma": "Arctic",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-arctic-adj-sense-1",
+          "ko": [
+            "북극의, 북극과 관련된."
+          ],
+          "en": [
+            "An Arctic place is the northern polar region of a planet.",
+            "An Arctic weather, wind, etc. is very cold."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈɑː(k)tɪk",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈɑɹ(k)tɪk",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary",
@@ -542684,125 +543985,6 @@
       "familyHeadwordId": "wd-import-british-n"
     },
     {
-      "id": "wd-import-brother-n",
-      "lemma": "Brother",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-brother-n-sense-1",
-          "ko": [
-            "형. 또는 오빠. (부록: 영어 가족과 친척)"
-          ],
-          "en": [
-            "Your brother is another male child of one or both of your parents."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "brothers",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈbɹʌðə(ɹ)",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈbɹʌðɚ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈbɹɐðɘ(ɹ)",
-          "variety": "NZ",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈbɹʌvə(ɹ)",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-catholic-adj",
-      "lemma": "Catholic",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-catholic-adj-sense-1",
-          "ko": [
-            "(종교) 가톨릭의.",
-            "(종교) 가톨릭."
-          ],
-          "en": [
-            "If something is Catholic it means it is related to a religion that follows Christianity.",
-            "If something is catholic it is diverse and all inclusive."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "more catholic",
-          "type": "comparative"
-        },
-        {
-          "form": "most catholic",
-          "type": "superlative"
-        }
-      ],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-catholic-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈkaθ(ə)lɪk",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈkæθ(ə)lɪk",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈkæθ(ə)lɪk",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ],
-      "familyHeadwordId": "wd-import-catholic-n"
-    },
-    {
       "id": "wd-import-chinese-adj",
       "lemma": "Chinese",
       "partOfSpeech": [
@@ -543667,46 +544849,6 @@
       ]
     },
     {
-      "id": "wd-import-pilgrim-n",
-      "lemma": "Pilgrim",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-pilgrim-n-sense-1",
-          "ko": [
-            "(역사) 17세기 북아메리카 동부 지역에 식민지를 개척한 영국 이주민."
-          ],
-          "en": [
-            "A pilgrim is a person who travels, usually on a journey to a place that of significant religious importance."
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [
-        {
-          "form": "pilgrims",
-          "type": "plural"
-        }
-      ],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈpɪlɡɹɪm",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary",
-        "src-simplewiktionary"
-      ]
-    },
-    {
       "id": "wd-import-romanian-adj",
       "lemma": "Romanian",
       "partOfSpeech": [
@@ -544557,6 +545699,69 @@
         "src-simplewiktionary"
       ],
       "familyHeadwordId": "wd-import-canadian-n"
+    },
+    {
+      "id": "wd-import-catholic-adj",
+      "lemma": "Catholic",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-catholic-adj-sense-1",
+          "ko": [
+            "(종교) 가톨릭의."
+          ],
+          "en": [
+            "If something is Catholic it means it is related to a religion that follows Christianity.",
+            "If something is catholic it is diverse and all inclusive."
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [
+        {
+          "form": "more catholic",
+          "type": "comparative"
+        },
+        {
+          "form": "most catholic",
+          "type": "superlative"
+        }
+      ],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-catholic-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈkaθ(ə)lɪk",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈkæθ(ə)lɪk",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈkæθ(ə)lɪk",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary",
+        "src-simplewiktionary"
+      ],
+      "familyHeadwordId": "wd-import-catholic-n"
     },
     {
       "id": "wd-import-commerce-n",
@@ -547932,6 +549137,37 @@
       "familyHeadwordId": "wd-import-say-v"
     },
     {
+      "id": "wd-import-sib-n",
+      "lemma": "sib",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-sib-n-sense-1",
+          "ko": [
+            "일가친척; 혈족; 혈연으로 이어진 사람들.",
+            "친척; 혈연관계에 있는 사람; 가까운 친척이든 먼 친척이든 관계없이 친족; 밀접하게 연결된 사람; 아주 가까운 동료나 친구.",
+            "형제자매 (성별 무관)"
+          ],
+          "en": [
+            "one related by blood or origin; especially on sharing an ancestor with another",
+            "a person's brother or sister"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-so-n",
       "lemma": "so",
       "partOfSpeech": [
@@ -550155,42 +551391,6 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-rear-n"
-    },
-    {
-      "id": "wd-import-rich-n",
-      "lemma": "rich",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-rich-n-sense-1",
-          "ko": [
-            "부유한, 부자의.",
-            "풍부한, 넉넉한. (토양) 비옥한, 기름진.",
-            "값진, 귀중한."
-          ],
-          "en": [
-            "people who have possessions and wealth (considered as a group)"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ɹɪt͡ʃ",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
     },
     {
       "id": "wd-import-rip-n",
@@ -554025,6 +555225,41 @@
       ]
     },
     {
+      "id": "wd-import-lily-n",
+      "lemma": "lily",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-lily-n-sense-1",
+          "ko": [
+            "(식물) 나리, 백합.",
+            "여자 이름."
+          ],
+          "en": [
+            "any liliaceous plant of the genus Lilium having showy pendulous flowers"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈlɪli",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-lime-v",
       "lemma": "lime",
       "partOfSpeech": [
@@ -556881,52 +558116,6 @@
         "src-oewn",
         "src-kowiktionary"
       ]
-    },
-    {
-      "id": "wd-import-woody-adj",
-      "lemma": "woody",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-woody-adj-sense-1",
-          "ko": [
-            "(식물학) 초본이 아닌, 목재의.",
-            "(식물학) 목질화된.",
-            "Woodrow의 별명에서 유래한 남자 이름."
-          ],
-          "en": [
-            "made hard like wood as the result of the deposition of lignin in the cell walls",
-            "abounding in trees",
-            "made of or containing or resembling wood"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-wood-n",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈwʊdi",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ],
-      "familyHeadwordId": "wd-import-wood-n"
     },
     {
       "id": "wd-import-yak-v",
@@ -564444,40 +565633,6 @@
       ]
     },
     {
-      "id": "wd-import-lily-n",
-      "lemma": "lily",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-lily-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "any liliaceous plant of the genus Lilium having showy pendulous flowers"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈlɪli",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-lining-n",
       "lemma": "lining",
       "partOfSpeech": [
@@ -566995,6 +568150,40 @@
       "pronunciations": [
         {
           "ipa": "ˈɹiːə",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-rich-n",
+      "lemma": "rich",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-rich-n-sense-1",
+          "ko": [
+            "남자 이름 (given name)."
+          ],
+          "en": [
+            "people who have possessions and wealth (considered as a group)"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ɹɪt͡ʃ",
           "variety": "",
           "sourceId": "src-oewn"
         }
@@ -570653,6 +571842,51 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-wizard-n"
+    },
+    {
+      "id": "wd-import-woody-adj",
+      "lemma": "woody",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-woody-adj-sense-1",
+          "ko": [
+            "(식물학) 초본이 아닌, 목재의.",
+            "(식물학) 목질화된."
+          ],
+          "en": [
+            "made hard like wood as the result of the deposition of lignin in the cell walls",
+            "abounding in trees",
+            "made of or containing or resembling wood"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-wood-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈwʊdi",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ],
+      "familyHeadwordId": "wd-import-wood-n"
     },
     {
       "id": "wd-import-woof-n",
@@ -575413,8 +576647,8 @@
         {
           "id": "wd-import-cuckoo-n-sense-1",
           "ko": [
-            "뻐꾸기.",
-            "괴짜."
+            "뻐꾸기",
+            "괴짜"
           ],
           "en": [
             "any of numerous European and North American birds having pointed wings and a long tail",
@@ -575462,8 +576696,8 @@
         {
           "id": "wd-import-cuckoo-v-sense-1",
           "ko": [
-            "뻐꾸기.",
-            "괴짜."
+            "뻐꾸기",
+            "괴짜"
           ],
           "en": [
             "repeat monotonously, like a cuckoo repeats its call"
@@ -596301,45 +597535,6 @@
       "familyHeadwordId": "wd-import-giggle-v"
     },
     {
-      "id": "wd-import-gigolo-n",
-      "lemma": "gigolo",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-gigolo-n-sense-1",
-          "ko": [
-            "여자에게 붙어 사는 남자. 흔히 술집 여자나 매춘부와 함께 사는 남자를 이른다. 이런 남자를 이르는 한국어 표현으로는 기둥서방이 있다."
-          ],
-          "en": [
-            "a man who has sex with and is supported by a woman"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈdʒɪɡ.ə.loʊ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈʒɪɡ.ə.ləʊ",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-ginger-adj",
       "lemma": "ginger",
       "partOfSpeech": [
@@ -598865,42 +600060,6 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-lexicon-n"
-    },
-    {
-      "id": "wd-import-lineup-n",
-      "lemma": "lineup",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-lineup-n-sense-1",
-          "ko": [
-            "라인업. 출전 선수들이 일렬로 서는 것.; 출전 선수 명단."
-          ],
-          "en": [
-            "the schedule of programs for a particular period",
-            "(baseball) a list of batters in the order in which they will bat",
-            "a line of persons arranged by police for inspection or identification"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈlaɪn.ʌp",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
     },
     {
       "id": "wd-import-little-adv",
@@ -607198,45 +608357,6 @@
       ]
     },
     {
-      "id": "wd-import-umlaut-n",
-      "lemma": "umlaut",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-umlaut-n-sense-1",
-          "ko": [
-            "움라우트, 일부 언어에서 발음을 명시하기 위해 모음 위에 붙이는 표시"
-          ],
-          "en": [
-            "a diacritical mark (two dots) placed over a vowel to indicate a change in sound in some languages"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈʊm.laʊt",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈʊm.laʊt",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-unduly-adv",
       "lemma": "unduly",
       "partOfSpeech": [
@@ -611989,6 +613109,40 @@
       ]
     },
     {
+      "id": "wd-import-benzene-n",
+      "lemma": "benzene",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-benzene-n-sense-1",
+          "ko": [
+            "(유기화학) 벤젠"
+          ],
+          "en": [
+            "a colorless liquid hydrocarbon; highly flammable; carcinogenic; the simplest of the aromatic compounds"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈbɛnziːn",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-benzine-n",
       "lemma": "benzine",
       "partOfSpeech": [
@@ -613057,41 +614211,6 @@
       ]
     },
     {
-      "id": "wd-import-buzzard-n",
-      "lemma": "buzzard",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-buzzard-n-sense-1",
-          "ko": [
-            "말똥가리."
-          ],
-          "en": [
-            "the common European short-winged hawk",
-            "a New World vulture that is common in South America and Central America and the southern United States"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈbʌzəɹd",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-bye-bye-n",
       "lemma": "bye-bye",
       "partOfSpeech": [
@@ -613160,42 +614279,6 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-cabbage-v"
-    },
-    {
-      "id": "wd-import-cadence-n",
-      "lemma": "cadence",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-cadence-n-sense-1",
-          "ko": [
-            "여자 이름."
-          ],
-          "en": [
-            "a recurrent rhythmical series",
-            "the close of a musical section",
-            "(prosody) the accent in a metrical foot of verse"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈkeɪ.dn̩s",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
     },
     {
       "id": "wd-import-calendar-v",
@@ -616160,6 +617243,45 @@
         {
           "ipa": "əsˈt͡ʃiːt",
           "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-ethanol-n",
+      "lemma": "ethanol",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-ethanol-n-sense-1",
+          "ko": [
+            "(유기화학) 에탄올"
+          ],
+          "en": [
+            "the intoxicating agent in fermented and distilled liquors; used pure or denatured as a solvent or in medicines and colognes and cleaning solutions and rocket fuel; proposed as a renewable clean-burning additive to gasoline"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈɛ.θə.nɒl",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈɛ.θə.nɑl",
+          "variety": "US",
           "sourceId": "src-oewn"
         }
       ],
@@ -620773,6 +621895,48 @@
       ]
     },
     {
+      "id": "wd-import-mammoth-adj",
+      "lemma": "mammoth",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-mammoth-adj-sense-1",
+          "ko": [
+            "거대한"
+          ],
+          "en": [
+            "so exceedingly large or extensive as to suggest a giant or mammoth"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-mammoth-n",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈmæməθ",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ],
+      "familyHeadwordId": "wd-import-mammoth-n"
+    },
+    {
       "id": "wd-import-manatee-n",
       "lemma": "manatee",
       "partOfSpeech": [
@@ -621787,45 +622951,6 @@
         {
           "ipa": "ˈnʌp.ʃəl",
           "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-o-clock-adv",
-      "lemma": "o'clock",
-      "partOfSpeech": [
-        "adverb"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-o-clock-adv-sense-1",
-          "ko": [
-            "(시간) 정각에. (부록: 영어 시간의 단위와 표현)"
-          ],
-          "en": [
-            "according to the clock"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "əˈklɒk",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "əˈklɑk",
-          "variety": "US",
           "sourceId": "src-oewn"
         }
       ],
@@ -629299,6 +630424,45 @@
       ]
     },
     {
+      "id": "wd-import-accursed-adj",
+      "lemma": "accursed",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-accursed-adj-sense-1",
+          "ko": [
+            "저주받은"
+          ],
+          "en": [
+            "under a curse"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "əˈkɜː.sɪd",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "əˈkɝ.sɪd",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-acrimony-n",
       "lemma": "acrimony",
       "partOfSpeech": [
@@ -631384,6 +632548,34 @@
           ],
           "en": [
             "unproductive of success"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
+      "id": "wd-import-brachium-n",
+      "lemma": "brachium",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-brachium-n-sense-1",
+          "ko": [
+            "(해부학) 위팔(upper arm)"
+          ],
+          "en": [
+            "(biology) a branching or armlike part of an animal"
           ],
           "concepts": []
         }
@@ -638080,34 +639272,6 @@
       "familyHeadwordId": "wd-import-homestead-v"
     },
     {
-      "id": "wd-import-honeybee-n",
-      "lemma": "honeybee",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-honeybee-n-sense-1",
-          "ko": [
-            "꿀벌."
-          ],
-          "en": [
-            "social bee often domesticated for the honey it produces"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-hornbook-n",
       "lemma": "hornbook",
       "partOfSpeech": [
@@ -640381,7 +641545,7 @@
         {
           "id": "wd-import-methanol-n-sense-1",
           "ko": [
-            "메탄올."
+            "(유기화학) 메탄올"
           ],
           "en": [
             "a light volatile flammable poisonous liquid alcohol; used as an antifreeze and solvent and fuel and as a denaturant for ethyl alcohol"
@@ -647244,40 +648408,6 @@
       ]
     },
     {
-      "id": "wd-import-treatise-n",
-      "lemma": "treatise",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-treatise-n-sense-1",
-          "ko": [
-            "연구서, 논문."
-          ],
-          "en": [
-            "a formal exposition"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈtɹiːtɪs",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-trichina-n",
       "lemma": "trichina",
       "partOfSpeech": [
@@ -649203,6 +650333,40 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-accrete-v"
+    },
+    {
+      "id": "wd-import-acetylene-n",
+      "lemma": "acetylene",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-acetylene-n-sense-1",
+          "ko": [
+            "(유기화학) 아세틸렌"
+          ],
+          "en": [
+            "a colorless flammable gas used chiefly in welding and in organic synthesis"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ə ˈsɛt əl ˌin",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
     },
     {
       "id": "wd-import-adjacency-n",
@@ -659636,6 +660800,40 @@
       "familyHeadwordId": "wd-import-lymph-n"
     },
     {
+      "id": "wd-import-magically-adv",
+      "lemma": "magically",
+      "partOfSpeech": [
+        "adverb"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-magically-adv-sense-1",
+          "ko": [
+            "마법으로, 마술로"
+          ],
+          "en": [
+            "in a magical manner"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈmædʒɪkli",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-magnetite-n",
       "lemma": "magnetite",
       "partOfSpeech": [
@@ -668689,45 +669887,6 @@
       ]
     },
     {
-      "id": "wd-import-apothecary-n",
-      "lemma": "apothecary",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-apothecary-n-sense-1",
-          "ko": [
-            "약제사."
-          ],
-          "en": [
-            "a health professional trained in the art of preparing and dispensing drugs"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "əˈpɒθəkəɹi",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "əˈpɑθəˌkɛəɹi",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-apprentice-v",
       "lemma": "apprentice",
       "partOfSpeech": [
@@ -672803,34 +673962,6 @@
       "familyHeadwordId": "wd-import-feminine-n"
     },
     {
-      "id": "wd-import-flightless-adj",
-      "lemma": "flightless",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-flightless-adj-sense-1",
-          "ko": [
-            "날지 못하는."
-          ],
-          "en": [
-            "incapable of flying"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
       "id": "wd-import-forfeiture-n",
       "lemma": "forfeiture",
       "partOfSpeech": [
@@ -675215,40 +676346,6 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-kingfisher-n",
-      "lemma": "kingfisher",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-kingfisher-n-sense-1",
-          "ko": [
-            "물총새."
-          ],
-          "en": [
-            "nonpasserine large-headed bird with a short tail and long sharp bill; usually crested and bright-colored; feed mostly on fish"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈkɪŋˌfɪʃə",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        }
-      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary"
@@ -678761,7 +679858,7 @@
         {
           "id": "wd-import-roadrunner-n-sense-1",
           "ko": [
-            "(새) 로드러너."
+            "로드러너 (두견과의 새)"
           ],
           "en": [
             "speedy largely terrestrial bird found from California and Mexico to Texas"
@@ -683215,49 +684312,6 @@
       ]
     },
     {
-      "id": "wd-import-contingency-n",
-      "lemma": "contingency",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-contingency-n-sense-1",
-          "ko": [
-            "만약의 사태 〔The quality of being contingent, of happening by chance; unpredictability.〕"
-          ],
-          "en": [
-            "a possible event or occurrence or result",
-            "the state of being contingent on something"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-contingent-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "kənˈtɪndʒənsi",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ],
-      "familyHeadwordId": "wd-import-contingency-n"
-    },
-    {
       "id": "wd-import-continually-adv",
       "lemma": "continually",
       "partOfSpeech": [
@@ -685995,54 +687049,6 @@
         "src-oewn",
         "src-kowiktionary"
       ]
-    },
-    {
-      "id": "wd-import-insectivore-n",
-      "lemma": "insectivore",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-insectivore-n-sense-1",
-          "ko": [
-            "식충(食蟲) 동물"
-          ],
-          "en": [
-            "any organism that feeds mainly on insects",
-            "small insect-eating mainly nocturnal terrestrial or fossorial mammals"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-insectivorous-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ɪnˈsɛktəˌvɔː",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ɪnˈsɛktəˌvɔɹ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ],
-      "familyHeadwordId": "wd-import-insectivore-n"
     },
     {
       "id": "wd-import-integrative-adj",
@@ -692654,35 +693660,6 @@
           ],
           "en": [
             "in an intelligible manner"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-interlocutor-n",
-      "lemma": "interlocutor",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-interlocutor-n-sense-1",
-          "ko": [
-            "토론에서 대담자."
-          ],
-          "en": [
-            "a person who takes part in a conversation",
-            "a performer in the middle of a minstrel line who engages the others in talk"
           ],
           "concepts": []
         }
@@ -702645,6 +703622,43 @@
       ]
     },
     {
+      "id": "wd-import-asia-n",
+      "lemma": "Asia",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-asia-n-sense-1",
+          "ko": [
+            "대륙의 이름 아시아.",
+            "Asia를 소문자로 쓴 것"
+          ],
+          "en": [
+            "the nations of the Asian continent collectively"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-asian-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ],
+      "familyHeadwordId": "wd-import-asia-n"
+    },
+    {
       "id": "wd-import-ceo-n",
       "lemma": "CEO",
       "partOfSpeech": [
@@ -704040,42 +705054,6 @@
       ]
     },
     {
-      "id": "wd-import-asia-n",
-      "lemma": "Asia",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-asia-n-sense-1",
-          "ko": [
-            "대륙의 이름 아시아."
-          ],
-          "en": [
-            "the nations of the Asian continent collectively"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-asian-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ],
-      "familyHeadwordId": "wd-import-asia-n"
-    },
-    {
       "id": "wd-import-bade-n",
       "lemma": "Bade",
       "partOfSpeech": [
@@ -705407,6 +706385,57 @@
       ]
     },
     {
+      "id": "wd-import-english-n",
+      "lemma": "English",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-english-n-sense-1",
+          "ko": [
+            "영국의 잉글랜드 지방 사람.",
+            "영국인",
+            "(스포츠) 당구나 볼링에서 공을 회전시키는 일."
+          ],
+          "en": [
+            "the discipline that studies the English language and literature",
+            "an Indo-European language belonging to the West Germanic branch; the official language of Britain and the United States and most of the commonwealth countries",
+            "(sports) the spin given to a ball by striking it on one side or releasing it with a sharp twist"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [
+        {
+          "type": "related-family",
+          "targetWordId": "wd-import-english-adj",
+          "transparency": "semi-transparent",
+          "noteKo": "OEWN 파생 연관 관계"
+        }
+      ],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ˈɪŋɡlɪʃ",
+          "variety": "GB",
+          "sourceId": "src-oewn"
+        },
+        {
+          "ipa": "ˈɪŋɡlɪʃ",
+          "variety": "US",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ],
+      "familyHeadwordId": "wd-import-english-n"
+    },
+    {
       "id": "wd-import-gipsy-n",
       "lemma": "Gipsy",
       "partOfSpeech": [
@@ -706449,56 +707478,6 @@
       ]
     },
     {
-      "id": "wd-import-english-n",
-      "lemma": "English",
-      "partOfSpeech": [
-        "noun"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-english-n-sense-1",
-          "ko": [
-            "영국의 잉글랜드 지방 사람.",
-            "영국인"
-          ],
-          "en": [
-            "the discipline that studies the English language and literature",
-            "an Indo-European language belonging to the West Germanic branch; the official language of Britain and the United States and most of the commonwealth countries",
-            "(sports) the spin given to a ball by striking it on one side or releasing it with a sharp twist"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [
-        {
-          "type": "related-family",
-          "targetWordId": "wd-import-english-adj",
-          "transparency": "semi-transparent",
-          "noteKo": "OEWN 파생 연관 관계"
-        }
-      ],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ˈɪŋɡlɪʃ",
-          "variety": "GB",
-          "sourceId": "src-oewn"
-        },
-        {
-          "ipa": "ˈɪŋɡlɪʃ",
-          "variety": "US",
-          "sourceId": "src-oewn"
-        }
-      ],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ],
-      "familyHeadwordId": "wd-import-english-n"
-    },
-    {
       "id": "wd-import-europe-n",
       "lemma": "Europe",
       "partOfSpeech": [
@@ -707286,43 +708265,6 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-pacific-adj",
-      "lemma": "Pacific",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-pacific-adj-sense-1",
-          "ko": [
-            "평화적, 우호적.",
-            "(the Pacific) 태평양"
-          ],
-          "en": [
-            "promoting peace",
-            "disposed to peace or of a peaceful nature",
-            "relating to or bordering the Pacific Ocean"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "pəˈsɪfɪk",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary"
@@ -708997,6 +709939,42 @@
       ]
     },
     {
+      "id": "wd-import-pacific-adj",
+      "lemma": "Pacific",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-pacific-adj-sense-1",
+          "ko": [
+            "평화적, 우호적."
+          ],
+          "en": [
+            "promoting peace",
+            "disposed to peace or of a peaceful nature",
+            "relating to or bordering the Pacific Ocean"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "pəˈsɪfɪk",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
+    },
+    {
       "id": "wd-import-puritan-n",
       "lemma": "Puritan",
       "partOfSpeech": [
@@ -709432,41 +710410,6 @@
       "relations": [],
       "analyses": [],
       "pronunciations": [],
-      "sources": [
-        "src-oewn",
-        "src-kowiktionary"
-      ]
-    },
-    {
-      "id": "wd-import-antarctic-adj",
-      "lemma": "Antarctic",
-      "partOfSpeech": [
-        "adjective"
-      ],
-      "status": "draft",
-      "meanings": [
-        {
-          "id": "wd-import-antarctic-adj-sense-1",
-          "ko": [
-            "남극의, 남극과 관련된.",
-            "남극 지방, 지대."
-          ],
-          "en": [
-            "at or near the south pole"
-          ],
-          "concepts": []
-        }
-      ],
-      "forms": [],
-      "relations": [],
-      "analyses": [],
-      "pronunciations": [
-        {
-          "ipa": "ænˈtɑːktɪk",
-          "variety": "",
-          "sourceId": "src-oewn"
-        }
-      ],
       "sources": [
         "src-oewn",
         "src-kowiktionary"
@@ -710516,6 +711459,40 @@
         "src-kowiktionary"
       ],
       "familyHeadwordId": "wd-import-afrikaans-n"
+    },
+    {
+      "id": "wd-import-antarctic-adj",
+      "lemma": "Antarctic",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "status": "draft",
+      "meanings": [
+        {
+          "id": "wd-import-antarctic-adj-sense-1",
+          "ko": [
+            "남극의, 남극과 관련된."
+          ],
+          "en": [
+            "at or near the south pole"
+          ],
+          "concepts": []
+        }
+      ],
+      "forms": [],
+      "relations": [],
+      "analyses": [],
+      "pronunciations": [
+        {
+          "ipa": "ænˈtɑːktɪk",
+          "variety": "",
+          "sourceId": "src-oewn"
+        }
+      ],
+      "sources": [
+        "src-oewn",
+        "src-kowiktionary"
+      ]
     },
     {
       "id": "wd-import-ashkenazi-n",
